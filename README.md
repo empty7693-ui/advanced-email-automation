@@ -86,3 +86,7 @@ Product details: https://message-assistent.pro/products/emailagent-advanced.html
 - Email Agent Advanced: https://message-assistent.pro/products/emailagent-advanced.html
 - YouTube: https://www.youtube.com/@message-assistent
 - Support and help: https://message-assistent.pro/help.html
+
+## Buyer guide and alternatives
+
+See the [Email Agent Advanced buyer guide](docs/BUYER-GUIDE.md) for workflow fit, alternatives and common questions.
